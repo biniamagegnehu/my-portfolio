@@ -1,71 +1,79 @@
-# Hi, I'm Biniam Agegnehu 👋
+# 🌐 Personal Developer Portfolio
 
-### Full-Stack Developer | Software Engineer | Web Application Developer
+A personal portfolio website built using HTML5 and CSS3 to showcase my professional profile, development interests, projects, and contact information.
 
-I am passionate about designing, developing, and building modern web applications that solve real-world problems.
+The project demonstrates my frontend development skills, website structure, styling techniques, and responsive design approach.
 
-I enjoy working across frontend and backend technologies, creating responsive user interfaces, developing APIs, and working with databases.
+## ✨ Features
 
-## 👨‍💻 About Me
+- Professional introduction section.
+- Personal profile and background.
+- Skills and technology presentation.
+- Project showcase.
+- Contact information.
+- Clean website layout.
+- Responsive design.
 
-- 💻 Interested in Full-Stack Web Development.
-- 🌱 Continuously improving my software development skills.
-- 🎓 Software Engineering Student at Mizan Tepi University.
-- 🚀 Building practical software projects.
-- 🎯 Focused on writing clean, maintainable, and efficient code.
+## 🛠️ Technologies Used
 
-## 🛠️ Technical Skills
+- **HTML5:** Semantic website structure.
+- **CSS3:** Styling, layouts, and visual presentation.
 
-### Frontend Development
-- HTML5
-- CSS3
-- JavaScript
-- React.js
+## 📸 Website Preview
 
-### Backend Development
-- Node.js
-- Express.js
-- REST APIs
+Add an actual screenshot of your website here:
 
-### Database
-- MongoDB
-- PostgreSQL
+![Personal Portfolio Preview](screenshots/portfolio-homepage.png)
 
-### Development Tools
-- Git
-- GitHub
-- Visual Studio Code
-- Postman
-- npm
+## 📂 Project Structure
 
-## 🚀 Featured Projects
+```text
+my-portfolio/
+│
+├── index.html
+├── style.css
+├── screenshots/
+│   └── portfolio-homepage.png
+└── README.md
+```
 
-### 1. Personal Portfolio Website
-A responsive personal portfolio showcasing my skills, projects, and experience.
+*Adjust the file and folder names to match your actual repository.*
 
-### 2. Student Management System
-A web application for managing student information and academic records.
+## 🚀 Live Demo
 
-### 3. E-commerce Application
-An online shopping application with product management and user authentication.
+Visit my portfolio:
 
-### 4. Task Management Application
-A productivity application for organizing and tracking tasks.
+https://biniamagegnehu.github.io/my-portfolio/
 
-## 📊 Development Focus
+## ⚙️ How to Run Locally
 
-- Full-Stack Web Development
-- REST API Development
-- Database Design
-- Responsive Web Design
-- Software Engineering
+1. Clone the repository:
 
-## 🤝 Connect With Me
+```bash
+git clone https://github.com/biniamagegnehu/my-portfolio.git
+```
+
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+## 🎯 Project Goals
+
+- Practice semantic HTML.
+- Improve CSS styling skills.
+- Build responsive website layouts.
+- Develop a professional online presence.
+- Present projects and development experience.
+
+## 👨‍💻 Developer
+
+**Biniam Agegnehu**
+
+Full-Stack Developer | Web & App Developer | Video Editor
 
 - GitHub: https://github.com/biniamagegnehu
-- Portfolio: Coming Soon
-- LinkedIn: Coming Soon
+- Portfolio: https://biniamagegnehu.github.io/my-portfolio/
+- Email: biniamagegnehu95@gmail.com
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+**Designed and developed with HTML5 and CSS3.**
