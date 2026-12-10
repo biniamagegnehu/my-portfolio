@@ -19,11 +19,7 @@ The project demonstrates my frontend development skills, website structure, styl
 - **HTML5:** Semantic website structure.
 - **CSS3:** Styling, layouts, and visual presentation.
 
-## 📸 Website Preview
 
-Add an actual screenshot of your website here:
-
-![Personal Portfolio Preview](screenshots/portfolio-homepage.png)
 
 ## 📂 Project Structure
 
