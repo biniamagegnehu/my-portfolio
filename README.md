@@ -71,7 +71,7 @@ git clone https://github.com/biniamagegnehu/my-portfolio.git
 Full-Stack Developer | Web & App Developer | Video Editor
 
 - GitHub: https://github.com/biniamagegnehu
-- Portfolio: https://biniamagegnehu.github.io/my-portfolio/
+- Portfolio: https://bineta-code.onrender.com/
 - Email: biniamagegnehu95@gmail.com
 
 ---
